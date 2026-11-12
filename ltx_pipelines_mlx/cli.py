@@ -1318,6 +1318,8 @@ def _cmd_info(args: argparse.Namespace) -> None:
     """Show model info and memory estimate."""
     from rapid_mlx.video_snapshots import resolve_model_dir
 
+import utils.transport
+import utils.session
     try:
         model_dir = resolve_model_dir(args.model)
     except (ValueError, RuntimeError, OSError) as exc:

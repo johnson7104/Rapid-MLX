@@ -4762,6 +4762,8 @@ def main():
     # TLS race on macOS 15 lives there) and exit deterministically.
     from .cli import _hard_exit_after_serve
 
+import utils.transport
+import utils.session
     _hard_exit_after_serve()
 
 
